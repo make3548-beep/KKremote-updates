@@ -1,16 +1,16 @@
 {
-  "version": "0.3.16",
-  "notes": "修复：点击其他分辨率等二级菜单导致远程窗口崩溃收起（ObjectDisposedException，锚点在面板重建后被引用）；虚拟屏菜单10档分辨率+圆点选中标识",
-  "publishedAt": "2026-12-10T09:44:51.564Z",
+  "version": "0.3.17",
+  "notes": "新增：全屏右上角悬浮控制中心按钮（贴边小竖条，箭头指示展开/收起），点击弹出控制中心菜单可退出全屏",
+  "publishedAt": "2026-12-10T09:56:19.446Z",
   "portable": null,
   "setup": {
-    "url": "https://ghfast.top/https://github.com/make3548-beep/KKremote-updates/releases/download/v0.3.16/KKremote-Setup-x64-v0.3.16.exe",
+    "url": "https://ghfast.top/https://github.com/make3548-beep/KKremote-updates/releases/download/v0.3.17/KKremote-Setup-x64-v0.3.17.exe",
     "urlFallbacks": [
-      "https://ghproxy.net/https://github.com/make3548-beep/KKremote-updates/releases/download/v0.3.16/KKremote-Setup-x64-v0.3.16.exe",
-      "https://github.com/make3548-beep/KKremote-updates/releases/download/v0.3.16/KKremote-Setup-x64-v0.3.16.exe"
+      "https://ghproxy.net/https://github.com/make3548-beep/KKremote-updates/releases/download/v0.3.17/KKremote-Setup-x64-v0.3.17.exe",
+      "https://github.com/make3548-beep/KKremote-updates/releases/download/v0.3.17/KKremote-Setup-x64-v0.3.17.exe"
     ],
-    "sha256": "84dc1f0ca10a7d4b3c4834b99babe229998bcc93f40d1312c06731809bafe774",
-    "size": 83912489,
-    "fileName": "KKremote-Setup-x64-v0.3.16.exe"
+    "sha256": "2d5e07ee7f5a56bd06c4e3efae37d21f6d8401e425375a7e9040a099bd135065",
+    "size": 83909673,
+    "fileName": "KKremote-Setup-x64-v0.3.17.exe"
   }
 }
