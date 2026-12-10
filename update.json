@@ -1,7 +1,16 @@
 {
   "version": "0.3.15",
   "notes": "应用内更新接入 ghfast/ghproxy 镜像加速并多级回退，解决下载超时；虚拟屏菜单对齐 UU 远程（10 档分辨率+圆点选中标识）",
-  "publishedAt": "2026-12-10T09:17:28.775Z",
+  "publishedAt": "2026-12-10T09:18:46.137Z",
   "portable": null,
-  "setup": null
+  "setup": {
+    "url": "https://ghfast.top/https://github.com/make3548-beep/KKremote-updates/releases/download/v0.3.15/KKremote-Setup-x64-v0.3.15.exe",
+    "urlFallbacks": [
+      "https://ghproxy.net/https://github.com/make3548-beep/KKremote-updates/releases/download/v0.3.15/KKremote-Setup-x64-v0.3.15.exe",
+      "https://github.com/make3548-beep/KKremote-updates/releases/download/v0.3.15/KKremote-Setup-x64-v0.3.15.exe"
+    ],
+    "sha256": "9a7754094c4c16915d358ba013b897d23edffc7f33516a5ed7d2ef8f88af3dc8",
+    "size": 83916097,
+    "fileName": "KKremote-Setup-x64-v0.3.15.exe"
+  }
 }
