@@ -1,0 +1,12 @@
+{
+  "version": "0.3.14",
+  "notes": "v0.3.14：请求路径异步化提速、虚拟屏会话感知自动化、采集切换热重启、线上更新链路",
+  "publishedAt": "2026-12-10T08:00:10.824Z",
+  "portable": null,
+  "setup": {
+    "url": "https://github.com/make3548-beep/KKremote-updates/releases/download/v0.3.14/KKremote-Setup-x64-v0.3.13.exe",
+    "sha256": "ad7c6708261d05054a2f23d93368df5e31ac3dfc53fa75fae7647bc8b85d49a3",
+    "size": 83909381,
+    "fileName": "KKremote-Setup-x64-v0.3.13.exe"
+  }
+}
