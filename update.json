@@ -1,12 +1,12 @@
 {
-  "version": "0.3.14",
-  "notes": "v0.3.14：请求异步化提速、虚拟屏会话感知自动化、采集切换热重启、升级脚本加固（步骤日志+UAC提权）",
-  "publishedAt": "2026-12-10T08:15:04.387Z",
+  "version": "0.3.15",
+  "notes": "虚拟屏菜单对齐 UU 远程：其他分辨率扩充为 10 档常见分辨率，跟随模式/分辨率/缩放均以圆点标识当前选中项",
+  "publishedAt": "2026-12-10T08:49:07.095Z",
   "portable": null,
   "setup": {
-    "url": "https://github.com/make3548-beep/KKremote-updates/releases/download/v0.3.14/KKremote-Setup-x64-v0.3.14.exe",
-    "sha256": "a615d84f08be1b374ab5b7b7aef8e90d5b9b89b51fbe6c83e66ee2d855b6c36e",
-    "size": 83916845,
+    "url": "https://github.com/make3548-beep/KKremote-updates/releases/download/v0.3.15/KKremote-Setup-x64-v0.3.14.exe",
+    "sha256": "d8955cc25bd97a868d38c2a940c0e5b0ce5c9956a6c3cd12b4da33a76c93e4cf",
+    "size": 83908220,
     "fileName": "KKremote-Setup-x64-v0.3.14.exe"
   }
 }
