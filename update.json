@@ -1,12 +1,12 @@
 {
   "version": "0.3.15",
   "notes": "虚拟屏菜单对齐 UU 远程：其他分辨率扩充为 10 档常见分辨率，跟随模式/分辨率/缩放均以圆点标识当前选中项",
-  "publishedAt": "2026-12-10T08:49:07.095Z",
+  "publishedAt": "2026-12-10T08:54:33.026Z",
   "portable": null,
   "setup": {
-    "url": "https://github.com/make3548-beep/KKremote-updates/releases/download/v0.3.15/KKremote-Setup-x64-v0.3.14.exe",
-    "sha256": "d8955cc25bd97a868d38c2a940c0e5b0ce5c9956a6c3cd12b4da33a76c93e4cf",
+    "url": "https://github.com/make3548-beep/KKremote-updates/releases/download/v0.3.15/KKremote-Setup-x64-v0.3.15.exe",
+    "sha256": "6797b6b8270e43dc0a9cd5f42494b71d508f8dabee144b097b960ea4651bde4d",
     "size": 83908220,
-    "fileName": "KKremote-Setup-x64-v0.3.14.exe"
+    "fileName": "KKremote-Setup-x64-v0.3.15.exe"
   }
 }
