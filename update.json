@@ -1,16 +1,16 @@
 {
-  "version": "0.3.17",
-  "notes": "新增：全屏右上角悬浮控制中心按钮（贴边小竖条，箭头指示展开/收起），点击弹出控制中心菜单可退出全屏",
-  "publishedAt": "2026-12-10T09:56:19.446Z",
+  "version": "0.3.18",
+  "notes": "控制中心侧边栏我的设备分组回显已保存设备，点击直接发起远程控制",
+  "publishedAt": "2026-12-10T14:23:43.679Z",
   "portable": null,
   "setup": {
-    "url": "https://ghfast.top/https://github.com/make3548-beep/KKremote-updates/releases/download/v0.3.17/KKremote-Setup-x64-v0.3.17.exe",
+    "url": "https://ghfast.top/https://github.com/make3548-beep/KKremote-updates/releases/download/v0.3.18/KKremote-Setup-x64-v0.3.18.exe",
     "urlFallbacks": [
-      "https://ghproxy.net/https://github.com/make3548-beep/KKremote-updates/releases/download/v0.3.17/KKremote-Setup-x64-v0.3.17.exe",
-      "https://github.com/make3548-beep/KKremote-updates/releases/download/v0.3.17/KKremote-Setup-x64-v0.3.17.exe"
+      "https://ghproxy.net/https://github.com/make3548-beep/KKremote-updates/releases/download/v0.3.18/KKremote-Setup-x64-v0.3.18.exe",
+      "https://github.com/make3548-beep/KKremote-updates/releases/download/v0.3.18/KKremote-Setup-x64-v0.3.18.exe"
     ],
-    "sha256": "2d5e07ee7f5a56bd06c4e3efae37d21f6d8401e425375a7e9040a099bd135065",
-    "size": 83909673,
-    "fileName": "KKremote-Setup-x64-v0.3.17.exe"
+    "sha256": "12cc72970faf7fc6f91848fbb81c30622c464ed3da4e6bae337f47554ea5061d",
+    "size": 83901657,
+    "fileName": "KKremote-Setup-x64-v0.3.18.exe"
   }
 }
