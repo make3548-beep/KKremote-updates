@@ -1,18 +1,18 @@
 {
-  "version": "0.3.19",
-  "notes": "应用内更新接入主控端局域网/异地组网镜像分发：被控端优先以局域网速度直接从主控端下载安装包，主控端不在线时自动回退 GitHub 镜像；修复虚拟屏二级菜单崩溃等",
-  "publishedAt": "2026-12-10T14:41:57.561Z",
+  "version": "0.3.20",
+  "notes": "侧边栏已保存设备点击进入与本机设备同款的设备主页（远程控制/配对/复制地址/画质设置），不再直接拉起远控窗口",
+  "publishedAt": "2026-12-10T15:07:22.560Z",
   "portable": null,
   "setup": {
-    "url": "http://192.168.0.172:47988/api/update/file?name=KKremote-Setup-x64-v0.3.19.exe",
+    "url": "http://192.168.0.172:47988/api/update/file?name=KKremote-Setup-x64-v0.3.20.exe",
     "urlFallbacks": [
-      "http://172.21.240.1:47988/api/update/file?name=KKremote-Setup-x64-v0.3.19.exe",
-      "https://ghfast.top/https://github.com/make3548-beep/KKremote-updates/releases/download/v0.3.19/KKremote-Setup-x64-v0.3.19.exe",
-      "https://ghproxy.net/https://github.com/make3548-beep/KKremote-updates/releases/download/v0.3.19/KKremote-Setup-x64-v0.3.19.exe",
-      "https://github.com/make3548-beep/KKremote-updates/releases/download/v0.3.19/KKremote-Setup-x64-v0.3.19.exe"
+      "http://172.21.240.1:47988/api/update/file?name=KKremote-Setup-x64-v0.3.20.exe",
+      "https://ghfast.top/https://github.com/make3548-beep/KKremote-updates/releases/download/v0.3.20/KKremote-Setup-x64-v0.3.20.exe",
+      "https://ghproxy.net/https://github.com/make3548-beep/KKremote-updates/releases/download/v0.3.20/KKremote-Setup-x64-v0.3.20.exe",
+      "https://github.com/make3548-beep/KKremote-updates/releases/download/v0.3.20/KKremote-Setup-x64-v0.3.20.exe"
     ],
-    "sha256": "73442d90afc46a4dd44db2f6f34fceb8fd36034b296e832518a2610e88ce0218",
-    "size": 83919579,
-    "fileName": "KKremote-Setup-x64-v0.3.19.exe"
+    "sha256": "2e080880733035451bfcb5cf7a21e3335d8fe43caab073c13580edcb2b960e3e",
+    "size": 83892337,
+    "fileName": "KKremote-Setup-x64-v0.3.20.exe"
   }
 }
