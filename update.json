@@ -1,12 +1,7 @@
 {
   "version": "0.3.15",
-  "notes": "虚拟屏菜单对齐 UU 远程：其他分辨率扩充为 10 档常见分辨率，跟随模式/分辨率/缩放均以圆点标识当前选中项",
-  "publishedAt": "2026-12-10T08:54:33.026Z",
+  "notes": "应用内更新接入 ghfast/ghproxy 镜像加速并多级回退，解决下载超时；虚拟屏菜单对齐 UU 远程（10 档分辨率+圆点选中标识）",
+  "publishedAt": "2026-12-10T09:17:28.775Z",
   "portable": null,
-  "setup": {
-    "url": "https://github.com/make3548-beep/KKremote-updates/releases/download/v0.3.15/KKremote-Setup-x64-v0.3.15.exe",
-    "sha256": "6797b6b8270e43dc0a9cd5f42494b71d508f8dabee144b097b960ea4651bde4d",
-    "size": 83908220,
-    "fileName": "KKremote-Setup-x64-v0.3.15.exe"
-  }
+  "setup": null
 }
